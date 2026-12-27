@@ -1,0 +1,8 @@
+build/
+*.obj
+*.exp
+*.lib
+log.txt
+imgui.ini
+cameras.txt
+__pycache__/

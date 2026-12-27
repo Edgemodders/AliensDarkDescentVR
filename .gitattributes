@@ -1,0 +1,6 @@
+* text=auto
+profile/** -text
+*.bat text eol=crlf
+*.ps1 text eol=crlf
+*.dll binary
+*.zip binary

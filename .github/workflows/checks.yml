@@ -1,0 +1,27 @@
+# Builds the plugin and runs every test that needs no game, on each push and pull request. Nothing is published.
+name: Checks
+on:
+  push:
+    branches: [main]
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  checks:
+    runs-on: windows-2022
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: '3.13'
+      - name: Test and build the plugin
+        shell: cmd
+        run: .\build.bat
+      - name: Test the script
+        run: |
+          pip install lupa==2.9
+          python -X utf8 tests\test_script.py profile\scripts\dark_descent_vr.lua
+      - name: Test the installer
+        run: powershell -ExecutionPolicy Bypass -File tests\test_install.ps1
+      - name: The zip holds what is in the profile folder
+        run: powershell -ExecutionPolicy Bypass -File package.ps1 -Check
