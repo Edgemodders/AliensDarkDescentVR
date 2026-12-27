@@ -13,7 +13,7 @@ It is a profile for [UEVR](https://github.com/praydog/UEVR) with a script and a 
 
 You need the game on Steam, [UEVR](https://github.com/praydog/UEVR/releases) 1.05 or newer, and a PC headset that works with SteamVR.
 
-1. Download [AliensDarkDescentGameSteam-Win64-Shipping.zip](https://github.com/Edgemodders/DarkDescentVR/raw/main/dist/AliensDarkDescentGameSteam-Win64-Shipping.zip). Do not rename or unpack it.
+1. Download [AliensDarkDescentGameSteam-Win64-Shipping.zip](https://github.com/Edgemodders/AliensDarkDescentVR/raw/main/dist/AliensDarkDescentGameSteam-Win64-Shipping.zip). Do not rename or unpack it.
 2. With the game closed, start `UEVRInjector.exe`, choose **Import Config** and pick the zip.
 3. Start SteamVR, then the game. In UEVR, choose **OpenXR**, select the game and click **Inject**.
 
